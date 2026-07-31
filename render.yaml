@@ -1,0 +1,23 @@
+services:
+  - type: web
+    name: oneplace-backend
+    runtime: java
+    rootDir: backend
+    plan: free
+
+    buildCommand: ./mvnw clean package -DskipTests
+
+    startCommand: java -jar target/*.jar
+
+    envVars:
+      - key: SPRING_DATASOURCE_URL
+        sync: false
+
+      - key: SPRING_DATASOURCE_USERNAME
+        sync: false
+
+      - key: SPRING_DATASOURCE_PASSWORD
+        sync: false
+
+      - key: APP_CORS_ALLOWED_ORIGIN
+        sync: false
