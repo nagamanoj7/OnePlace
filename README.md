@@ -61,19 +61,28 @@ npm run dev
 ## Screenshots
 
 ### Dashboard
+Provides a centralized overview of reminders, subscriptions, warranties, and tracked items, helping users quickly monitor important information.
 
 ![Dashboard](Screenshots/dashboard.png)
 
 ### Reminders
+Manage upcoming reminders with an intuitive interface, including search, create, update, and delete functionality.
+
 ![Reminders](Screenshots/reminders.png)
 
 ### Subscriptions
+Track recurring subscriptions, monitor monthly expenses, and keep important renewal dates organized.
+
 ![Subscriptions](Screenshots/subscriptions.png)
 
 ### Documents
+Store and organize important personal documents such as passports, licenses, and certificates in one place.
+
 ![Documents](Screenshots/documents.png)
 
 ### Vehicle
+Manage vehicle-related information including insurance, maintenance records, registration details, and upcoming service reminders.
+
 ![Vehicle](Screenshots/vehicle.png)
 
 ---
