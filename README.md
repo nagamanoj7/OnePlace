@@ -64,6 +64,18 @@ npm run dev
 
 ![Dashboard](Screenshots/dashboard.png)
 
+### Reminders
+![Reminders](Screenshots/reminders.png)
+
+### Subscriptions
+![Subscriptions](Screenshots/subscriptions.png)
+
+### Documents
+![Documents](Screenshots/documents.png)
+
+### 
+![Vehicle](Screenshots/vehicle.png)
+
 ---
 
 ## Author
