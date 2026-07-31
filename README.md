@@ -60,7 +60,9 @@ npm run dev
 
 ## Screenshots
 
-Screenshots will be added soon.
+### Dashboard
+
+![Dashboard](screenshots/dashboard.png)
 
 ---
 
