@@ -4,10 +4,10 @@ import { FaCalendarAlt } from "react-icons/fa";
 import DashboardPage from "./pages/DashboardPage";
 import CategoryPage from "./pages/CategoryPage";
 
-import Sidebar from "./components/Sidebar";
-import TopBar from "./components/TopBar";
-import ItemForm from "./components/ItemForm";
-import SettingsPage from "./components/SettingsPage";
+import Sidebar from "./Components/Sidebar";
+import TopBar from "./Components/TopBar";
+import ItemForm from "./Components/ItemForm";
+import SettingsPage from "./Components/SettingsPage";
 
 import {
     createItem,

@@ -5,10 +5,10 @@ import {
     FaShieldAlt
 } from "react-icons/fa";
 
-import SummaryCard from "../components/SummaryCard";
-import UpcomingPanel from "../components/UpcomingPanel";
-import ScorePanel from "../components/ScorePanel";
-import ItemTable from "../components/ItemTable";
+import SummaryCard from "../Components/SummaryCard";
+import UpcomingPanel from "../Components/UpcomingPanel";
+import ScorePanel from "../Components/ScorePanel";
+import ItemTable from "../Components/ItemTable";
 
 function DashboardPage({
     dashboard,

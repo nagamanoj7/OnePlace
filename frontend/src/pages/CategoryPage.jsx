@@ -1,4 +1,4 @@
-import ItemTable from "../components/ItemTable";
+import ItemTable from "../Components/ItemTable";
 
 function CategoryPage({
     currentPage,
