@@ -1,4 +1,4 @@
-const API_URL = "http://localhost:8080/api/items";
+const API_BASE_URL = "https://oneplace-backend-production.up.railway.app";
 
 const categoryIcons = {
     Reminder: "🔔",
