@@ -1,7 +1,6 @@
-const API_URL = "http://localhost:8080/api/dashboard";
+const API_URL = "https://oneplace-backend-production.up.railway.app/api/dashboard";
 
 export async function getDashboard() {
-
     const response = await fetch(API_URL);
 
     if (!response.ok) {
