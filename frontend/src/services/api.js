@@ -1,4 +1,4 @@
-const API_URL = "https://oneplace-backend-production.up.railway.app/api/items";
+const API_URL = "https://oneplace-backend-2757.onrender.com/api/items";
 
 const categoryIcons = {
     Reminder: "🔔",
